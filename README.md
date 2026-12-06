@@ -5,8 +5,8 @@
 
 <div align="center">
 
-  <img src="https://placehold.co/180x60/244684/FFFFFF?text=CYROX+SOFTECH" alt="Cyrox Softech Logo" width="220" />
-  <!-- img src="https://cyroxsoftech.com/assets/img/logo.png" alt="Cyrox Softech" width="220" /-->
+  <!-- img src="https://placehold.co/180x60/244684/FFFFFF?text=CYROX+SOFTECH" alt="Cyrox Softech Logo" width="220" /-->
+  <img src="https://raw.githubusercontent.com/cyroxsoftech/.github/main/assets/colored-cover-pic.png" alt="Cyrox Softech" width="220">
   <h1>Building Intelligent Digital Solutions.</h1>
 
   <p>
